@@ -1,0 +1,3 @@
+# Welcome to the rdk-xconf-logserver wiki.
+
+The Alticast Xconf Log Server is a simple file server written in the Go Language. It may be used to upload files to the server and stored to the local file system. Uploaded files may also be downloaded via the Web UI or a REST API.

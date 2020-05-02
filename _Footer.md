@@ -1,0 +1,1 @@
+Copyright (C) 2020 Alticast Inc. All rights reserved.

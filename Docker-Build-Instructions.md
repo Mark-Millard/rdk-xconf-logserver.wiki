@@ -11,7 +11,10 @@ This page describes how to build and configure the Xconf Log Server using Docker
       * [Connect to Cassandra Server Instance](#connect-to-cassandra-server-instance-cqlsh)
       * [Specify Keyspace](#specify-keyspace)
       * [Create Tables](#create-tables)
-        * [LogEntry Table](#log-entry)
+        * [LogEntry Table](#logentry-table)
+        * [LogOwner Table](#logowner-table)
+        * [LogSize Table](#logsize-table)
+        * [LogTimestamp Table](#logtimestamp-table)
 
 # Server Architecture
 
@@ -132,11 +135,22 @@ CREATE TABLE "LogEntry" (
 This will create a table called **LogEntry** with the following columns
 
 * **time_id** - A unique identifier based on a timestamp. The primary key.
-
 * **file_name** - The name of the file (i.e. B827EBEADCAB_Logs_03-31-20-09-55PM.tgz).
-
 * **location** - The location of the file (i.e. URL to local file system or remote server).
-
 * **contact** - Contact information for the file owner (i.e. email address or user name).
-
 * **description** - A textual description of the file contents.
+
+##### LogOwner Table
+
+````
+CREATE TABLE "LogOwner" (
+  time_id timeuuid,
+  owner text,
+  PRIMARY KEY ((time_id), owner)
+);
+````
+
+This will create a table called **LogOwner** with the following columns
+
+* **time_id** - A unique identifier based on a timestamp. The primary key.
+* **owner** - The owner of the file (i.e. STB MAC Address - B827EBEADCAB).

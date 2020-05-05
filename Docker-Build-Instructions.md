@@ -64,10 +64,27 @@ $ docker run --name xconf-logserver-cassandra -v /opt/logserver/cassandra:/var/l
 
 The "_-v /opt/logserver/cassandra:/var/lib/cassandra_" part of the command mounts the "_/opt/logserver/cassandra_" directory from the underlying host system as "_/var/lib/cassandra_" inside the container, where Cassandra by default will write its data files.
 
-````
-Note: you will probably need to stop the running container started above before restarting it with the mapped storage volume.
-````
+**Note:** you will probably need to stop the running container started above before restarting it with the mapped storage volume.
 
 ### Cassandra DB Setup
 
 You should now be ready to  configure the Cassandra database for the Xconf log server.
+
+#### Connect to Cassandra Server Instance (cqlsh)
+
+The following command starts another Cassandra container instance and runs cqlsh (Cassandra Query Language Shell) against your original Cassandra container, allowing you to execute CQL statements against your database instance:
+
+````
+$ docker run -it --network xconf-logserver-network --rm cassandra cqlsh xconf-logserver-cassandra
+````
+
+You should see something like:
+
+````
+Connected to Test Cluster at xconf-logserver:9042.
+[cqlsh 5.0.1 | Cassandra 2.1.21 | CQL spec 3.2.1 | Native protocol v3]
+Use HELP for help.
+cqlsh>
+````
+
+More information about the CQL can be found in the [Cassandra documentation](https://cassandra.apache.org/doc/latest/cql/index.html).

@@ -5,6 +5,7 @@ This page describes how to build and configure the Xconf Log Server using Docker
 * [Server Configuration](#server-configuration)
   * [Docker Installation](#docker-installation)
   * [Docker Network Configuration](#docker-network-configuration)
+  * [Cassandra Configuration](#cassandra-configuration)
 
 # Server Architecture
 
@@ -27,3 +28,15 @@ $ docker network create -d bridge xconf-logserver-network
 ````
 
 Use "_docker network ls_" to verify that the network was created.
+
+## Cassandra Configuration
+
+Downloading and running the Cassandra instance is simple:
+
+````
+$ docker run --name xconf-logserver-cassaandra --network xconf-logserver-network -d cassandra:2.1
+````
+
+This should pull version 2.1 of the Docker Cassandra image and start the container.  The container will be named _xconf-logsserver-cassandra_.
+
+Use "_docker image ls_" and "_docker container ls_" to confirm that the Docker Cassandra image was built and that the container is running.

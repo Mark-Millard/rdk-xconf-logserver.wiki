@@ -1,10 +1,10 @@
 This page provides a portal for disseminating Developer information.
 
-# Software Architecture
+# Server Architecture
 
 The following image shows how the Alticast Xconf Log Server is defined in context of the RDK Xconf Server technology.
 
-
+![Alticst Log Server Architecture](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Alticast-LogServer-Architecture.png)
 
 # Docker Support
 

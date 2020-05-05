@@ -16,6 +16,7 @@ This page describes how to build and configure the Xconf Log Server using Docker
         * [LogSize Table](#logsize-table)
         * [LogTimestamp Table](#logtimestamp-table)
       * [Create Column Indices](#create-column-indices)
+  * [Log Server Build Instructions](#log-server-build-instructions)
 
 # Server Architecture
 
@@ -202,3 +203,30 @@ cqlsh:LogDataService> CREATE INDEX ON "LogSize" (size);
 ````
 
 > **Note**: the columns, “_contact_”, “_description_” and “_location_” in the LogEntry table will not be searchable since we are not indicating that they are secondary keys.
+
+Xconf Log Server Configuration
+The Xconf Log Server may be built and executed as a Docker image.
+
+
+### Log Server Build Instructions
+
+Begin by downloading the Xconf Log Server source from Github.
+
+````
+$ git clone https://github.com/alticast/rdk-xconf-logserver.git
+````
+
+A “_Dockerfile_” has been provided that may be use for the construction of the image. To build the image, do the following:
+
+````
+$ cd rdk-xconf-logserver/docker
+$ docker build --no-cache --rm -t logserver:v0.1.0 .
+````
+
+To check whether the image was created successfully, use:
+
+```
+$ docker image ls -a
+```
+
+You should see a **REPOSITORY** image listing for "_logserver_" with the build **TAG** "_v0.1.0_".

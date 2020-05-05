@@ -10,6 +10,8 @@ This page describes how to build and configure the Xconf Log Server using Docker
     * [Cassandra DB Setup](#cassandra-db-setup)
       * [Connect to Cassandra Server Instance](#connect-to-cassandra-server-instance-cqlsh)
       * [Specify Keyspace](#specify-keyspace)
+      * [Create Tables](#create-tables)
+        * [LogEntry Table](#log-entry)
 
 # Server Architecture
 
@@ -109,3 +111,32 @@ To use this keyspace, do the following:
 ````
 cqlsh> USE “LogDataService”;
 ````
+
+#### Create Tables
+
+To create the data model tables, enter the following command at the "**cqlsh:LogDataService>**" prompt:
+
+##### LogEntry Table
+
+````
+CREATE TABLE "LogEntry" (
+  time_id timeuuid,
+  file_name text,
+  location text,
+  contact text,
+  description text,
+  PRIMARY KEY ((time_id), file_name, contact, description, location)
+);
+````
+
+This will create a table called **LogEntry** with the following columns
+
+* **time_id** - A unique identifier based on a timestamp. The primary key.
+
+* **file_name** - The name of the file (i.e. B827EBEADCAB_Logs_03-31-20-09-55PM.tgz).
+
+* **location** - The location of the file (i.e. URL to local file system or remote server).
+
+* **contact** - Contact information for the file owner (i.e. email address or user name).
+
+* **description** - A textual description of the file contents.

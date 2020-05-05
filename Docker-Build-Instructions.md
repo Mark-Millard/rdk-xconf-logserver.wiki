@@ -201,4 +201,4 @@ cqlsh:LogDataService> CREATE INDEX ON "LogTimestamp" (create_date);
 cqlsh:LogDataService> CREATE INDEX ON "LogSize" (size);
 ````
 
-> **Note**: the columns, “_contact_”, “_description_” and “_location_” will not be searchable since we are not indicating that they are secondary keys.
+> **Note**: the columns, “_contact_”, “_description_” and “_location_” in the LogEntry table will not be searchable since we are not indicating that they are secondary keys.

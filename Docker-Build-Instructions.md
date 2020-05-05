@@ -49,10 +49,12 @@ Create a data directory on the host system (outside the container) and mount thi
 
 ````
 $ sudo mkdir -p /opt/logserver/cassandra
-$ sudo chown -R ubuntu /opt/logserver
-$ chgrp -R ubuntu /opt/logserver
+$ sudo chown -R <user> /opt/logserver
+$ chgrp -R <group> /opt/logserver
 $ chmod -R 755 /opt/logserver/cassandra
 ````
+
+Where **<user>** is the file owner for the directory "_/opt/logserver_" and **<group>** is the file group for the directory "_/opt/logserver_". The linux owner and group should already exist on the host development platform before running the above commands.
 
 Then start the Cassandra container like this:
 

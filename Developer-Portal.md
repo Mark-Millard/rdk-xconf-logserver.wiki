@@ -2,7 +2,9 @@ This page provides a portal for disseminating Developer information.
 
 # Software Architecture
 
-TBD
+The following image shows how the Alticast Xconf Log Server is defined in context of the RDK Xconf Server technology.
+
+
 
 # Docker Support
 

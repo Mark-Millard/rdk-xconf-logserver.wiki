@@ -6,6 +6,8 @@ This page describes how to build and configure the Xconf Log Server using Docker
   * [Docker Installation](#docker-installation)
   * [Docker Network Configuration](#docker-network-configuration)
   * [Cassandra Configuration](#cassandra-configuration)
+    * [Database Storage](#database-storage)
+    * [Cassandra DB Setup](#cassandra-db-setup)
 
 # Server Architecture
 
@@ -40,3 +42,26 @@ $ docker run --name xconf-logserver-cassandra --network xconf-logserver-network 
 This should pull version 2.1 of the Docker Cassandra image and start the container.  The container will be named _xconf-logsserver-cassandra_.
 
 Use "_docker image ls_" and "_docker container ls_" to confirm that the Docker Cassandra image was built and that the container is running.
+
+### Database Storage
+
+Create a data directory on the host system (outside the container) and mount this to a directory visible from inside the container. This places the database files in a known location on the host system, and makes it easy for tools and applications on the host system to access the files. Make sure that the directory exists, and that the directory permissions and other security mechanisms on the host system are set up correctly.
+
+````
+$ sudo mkdir -p /opt/logserver/cassandra
+$ sudo chown -R ubuntu /opt/logserver
+$ chgrp -R ubuntu /opt/logserver
+$ chmod -R 755 /opt/logserver/cassandra
+````
+
+Then start the Cassandra container like this:
+
+````
+$ docker run --name xconf-logserver-cassandra -v /opt/logserver/cassandra:/var/logserver/cassandra --network xconf-logserver-network -d cassandra:2.1
+````
+
+The "_-v /opt/logserver/cassandra:/var/lib/cassandra_" part of the command mounts the "_/opt/logserver/cassandra_" directory from the underlying host system as "_/var/lib/cassandra_" inside the container, where Cassandra by default will write its data files.
+
+### Cassandra DB Setup
+
+You should now be ready to  configure the Cassandra database for the Xconf log server.

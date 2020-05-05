@@ -34,7 +34,7 @@ Use "_docker network ls_" to verify that the network was created.
 Downloading and running the Cassandra instance is simple:
 
 ````
-$ docker run --name xconf-logserver-cassaandra --network xconf-logserver-network -d cassandra:2.1
+$ docker run --name xconf-logserver-cassandra --network xconf-logserver-network -d cassandra:2.1
 ````
 
 This should pull version 2.1 of the Docker Cassandra image and start the container.  The container will be named _xconf-logsserver-cassandra_.

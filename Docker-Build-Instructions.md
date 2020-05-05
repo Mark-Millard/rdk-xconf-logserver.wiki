@@ -30,7 +30,7 @@ Instructions for installing Docker on the Ubuntu 18.04 LTS 64-bit host developme
 
 ## Docker Network Configuration
 
-The Docker configuration for Cassandra and the log server will use a custom bridge network. To create a new Docker network called x_conf-logserver-network_, do the following:
+The Docker configuration for Cassandra and the log server will use a custom bridge network. To create a new Docker network called _xconf-logserver-network_, do the following:
 
 ````
 $ docker network create -d bridge xconf-logserver-network
@@ -39,6 +39,8 @@ $ docker network create -d bridge xconf-logserver-network
 Use "_docker network ls_" to verify that the network was created.
 
 ## Cassandra Configuration
+
+The Cassandra DB runs in a Docker container, utilizing an official image downloaded from the [Docker Hub](https://hub.docker.com/_/cassandra). For this configuration, Cassandra v2.1 is used.
 
 Downloading and running the Cassandra instance is simple:
 

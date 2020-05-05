@@ -73,9 +73,7 @@ $ docker run --name xconf-logserver-cassandra -v /opt/logserver/cassandra:/var/l
 
 The "_-v /opt/logserver/cassandra:/var/lib/cassandra_" part of the command mounts the "_/opt/logserver/cassandra_" directory from the underlying host system as "_/var/lib/cassandra_" inside the container, where Cassandra by default will write its data files.
 
-<div class="text-blue">
-Note: you will probably need to stop the running container started above before restarting it with the mapped storage volume.
-</div>
+> **Note**: you will probably need to stop the running container started above before restarting it with the mapped storage volume.
 
 ### Cassandra DB Setup
 

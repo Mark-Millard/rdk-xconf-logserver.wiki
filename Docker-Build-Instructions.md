@@ -4,7 +4,7 @@ This page describes how to build and configure the Xconf Log Server using Docker
 * [Server Architecture](#server-architecture)
 * [Server Configuration](#server-configuration)
   * [Docker Installation](#docker-installation)
-  * [Docker Network Configuration])#docker-network-configuration)
+  * [Docker Network Configuration](#docker-network-configuration)
 
 # Server Architecture
 

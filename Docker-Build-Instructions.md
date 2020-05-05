@@ -168,7 +168,7 @@ CREATE TABLE "LogSize" (
 This will create a table called **LogSize** with the following columns
 
 * time_id - A unique identifier based on a timestamp.
-* size - The size of the file (in MB).
+* size - The size of the file (in Bytes).
 
 ##### LogTimestamp Table
 

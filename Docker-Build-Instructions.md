@@ -8,6 +8,7 @@ This page describes how to build and configure the Xconf Log Server using Docker
   * [Cassandra Configuration](#cassandra-configuration)
     * [Database Storage](#database-storage)
     * [Cassandra DB Setup](#cassandra-db-setup)
+      * [Connect to Cassandra Server Instance](#connect-to-cassandra-server-instance-cqlsh)
 
 # Server Architecture
 

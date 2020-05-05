@@ -15,6 +15,7 @@ This page describes how to build and configure the Xconf Log Server using Docker
         * [LogOwner Table](#logowner-table)
         * [LogSize Table](#logsize-table)
         * [LogTimestamp Table](#logtimestamp-table)
+      * [Create Column Indices](*create-column-indices)
 
 # Server Architecture
 
@@ -169,7 +170,7 @@ CREATE TABLE "LogSize" (
 
 This will create a table called **LogSize** with the following columns
 
-* time_id - A unique identifier based on a timestamp.
+* time_id - A unique identifier based on a timestamp. The primary key.
 * size - The size of the file (in Bytes).
 
 ##### LogTimestamp Table
@@ -185,6 +186,19 @@ CREATE TABLE "LogTimestamp" (
 
 This will create a table called **LogTimestamp** with the following columns
 
-* **time_id** - A unique identifier based on a timestamp.
+* **time_id** - A unique identifier based on a timestamp. The primary key.
 * **create_date** - A date stamp indicating when the file was created (i.e. UTC).
 * **modify_date** - A date stamp indicating when the file was last modified (i.e. UTC)
+
+#### Create Column Indices
+
+In order to query against each of the columns, create an index for each column. At the "_cqlsh:LogDataService>_" prompt, enter the following four commands:
+
+````
+cqlsh:LogDataService> CREATE INDEX ON "LogEntry" (file_name);
+cqlsh:LogDataService> INDEX ON "LogOwner" (owner);
+cqlsh:LogDataService> INDEX ON "LogTimestamp" (create_date);
+cqlsh:LogDataService> INDEX ON "LogSize" (size);
+````
+
+> **Note**: the columns, “_contact_”, “_description_” and “_location_” will not be searchable since we are not indicating that they are secondary keys.

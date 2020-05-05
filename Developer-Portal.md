@@ -6,7 +6,7 @@ The following image shows how the Alticast Xconf Log Server is defined in contex
 
 ![Alticast Log Server Architecture](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Alticast-LogServer-Architecture.png)
 
-The Alticast Log Server is a RDK component that works in conjunction with the RDK Xconf Server, providing services for uploading and downloading logs collected from an RDK Client. The log server may be configured independently from the the RDK Xconf Server, using a separate Cassandra DB to manage meta-data associated with the log files.
+The Alticast Log Server is a RDK component that works in conjunction with the RDK Xconf Server, providing services for uploading and downloading logs collected from an RDK Xconf Client. The log server may be configured independently from the the RDK Xconf Server, using a separate Cassandra DB to manage meta-data associated with the log files.
 
 # Docker Support
 

@@ -1,4 +1,4 @@
-This page describes how to build and configure the Xconf Log Server using Docker.
+This page describes how to build and configure the Xconf Log Server using Docker. The host development environment assumes that you are using an Ubuntu 18.04 LTS 64-bit linux platform.
 
 ## Table of Contents
 * [Server Architecture](#server-architecture)
@@ -12,11 +12,11 @@ The Xconf Log Server is comprised of two Docker containers communicating over a 
 
 # Server Configuration
 
-The information here describes how to set up the log server configuration for a Docker container built using the _Dockerfile_ provided with the _rdk-xconf-logserver_ source. The configuration uses a pre-defined Ubuntu 18.04 LTS 64-bit Docker image distributed via [Docker Hub](https://hub.docker.com/).
+The information here describes how to set up the log server configuration for a Docker container built using the _Dockerfile_ provided with the _rdk-xconf-logserver_ source. The _Dockerfile_ configuration uses a pre-defined Ubuntu 18.04 LTS 64-bit Docker image distributed via [Docker Hub](https://hub.docker.com/).
 
 ## Docker Installation
 
-Instructions for installing Docker on the Ubuntu 18.04 LTS 64-bit platform may be found on the [Get Docker Engine - Community for Ubuntu](https://docs.docker.com/engine/install/ubuntu/) web site.
+Instructions for installing Docker on the Ubuntu 18.04 LTS 64-bit host development platform may be found on the [Get Docker Engine - Community for Ubuntu](https://docs.docker.com/engine/install/ubuntu/) web site.
 
 ## Docker Network Configuration
 

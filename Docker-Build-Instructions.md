@@ -18,7 +18,7 @@ This page describes how to build and configure the Xconf Log Server using Docker
 
 # Server Architecture
 
-The Xconf Log Server is comprised of two Docker containers communicating over a Docker network bridge. The first container is configured for the Cassandra NoSQL DB and the second container is configured for the log server.
+The Xconf Log Server is comprised of two Docker containers communicating over a Docker network bridge. The first container is configured for the log server and the second container is configured for a Cassandra NoSQL database. The log server is designed to store the log files using a shared volume between the Docker container and the host machine. Meta-data, information about the log file, is stored in the Cassandra DB.
 
 # Server Configuration
 

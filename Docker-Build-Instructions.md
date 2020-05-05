@@ -230,3 +230,23 @@ $ docker image ls -a
 ```
 
 You should see a **REPOSITORY** image listing for "_logserver_" with the build **TAG** "_v0.1.0_".
+
+#### Log Server Configuration
+
+This build uses the default configuration, _config.yml_, located in “_/etc/logserver_”. The Cassandra host is specified for the _xconf-logserver-cassandra_ Docker container described above. Logs will be stored locally under the directory "_/opt/logserver/logs_".
+
+#### Run Docker Container
+
+To run the Docker container, and thus the Xconf Log Server, use:
+
+````
+$ docker run --network xconf-logserver-network -p 8080:8080 -v /opt/logserver/logs:/opt/logserver/logs -t -i logserver:v0.1.0
+````
+
+The _xconf-logserver-network_ is the Docker bridge network configured to work with the Cassandra DB Docker container (see above) that manages the log server's meta-data. If the log server is configured to use a different Cassandra server, then the --network option may be dropped.
+
+The logserver Docker port 8080 is mapped to the Docker host platform running the log server. If the log server is configured to use a different port (see config.yml), then this port should be modified appropriately to map the correct value.
+
+The logserver Docker directory, /opt/logserver/logs is mapped to the Docker host platform directory /opt/logserver/logs. If the config.yml file specifies a different directory, then this volume specification should be modified appropriately to map the correct location.
+
+ 

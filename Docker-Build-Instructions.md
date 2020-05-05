@@ -9,6 +9,7 @@ This page describes how to build and configure the Xconf Log Server using Docker
     * [Database Storage](#database-storage)
     * [Cassandra DB Setup](#cassandra-db-setup)
       * [Connect to Cassandra Server Instance](#connect-to-cassandra-server-instance-cqlsh)
+      * [Specify Keyspace](#specify-keyspace)
 
 # Server Architecture
 
@@ -89,3 +90,22 @@ cqlsh>
 ````
 
 More information about the CQL can be found in the [Cassandra documentation](https://cassandra.apache.org/doc/latest/cql/index.html).
+
+#### Specify Keyspace
+
+To create the Xconf log server keyspace, enter the following command at the "**cqlsh>**" prompt:
+
+````
+CREATE KEYSPACE "LogDataService" WITH replication = {
+'class': 'SimpleStrategy',
+'replication_factor': '1'
+};
+````
+
+This creates the keyspace, **LogDataService**.
+
+To use this keyspace, do the following:
+
+````
+cqlsh> USE “LogDataService”;
+````

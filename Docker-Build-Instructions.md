@@ -154,3 +154,35 @@ This will create a table called **LogOwner** with the following columns
 
 * **time_id** - A unique identifier based on a timestamp. The primary key.
 * **owner** - The owner of the file (i.e. STB MAC Address - B827EBEADCAB).
+
+##### LogSize Table
+
+````
+CREATE TABLE "LogSize" (
+  time_id timeuuid,
+  size bigint,
+  PRIMARY KEY ((time_id), size)
+);
+````
+
+This will create a table called **LogSize** with the following columns
+
+* time_id - A unique identifier based on a timestamp.
+* size - The size of the file (in MB).
+
+##### LogTimestamp Table
+
+````
+CREATE TABLE "LogTimestamp" (
+  time_id timeuuid,
+  create_date timestamp,
+  modify_date timestamp,
+  PRIMARY KEY ((time_id), create_date)
+);
+````
+
+This will create a table called **LogTimestamp** with the following columns
+
+* **time_id** - A unique identifier based on a timestamp.
+* **create_date** - A date stamp indicating when the file was created (i.e. UTC).
+* **modify_date** - A date stamp indicating when the file was last modified (i.e. UTC)

@@ -17,6 +17,8 @@ This page describes how to build and configure the Xconf Log Server using Docker
         * [LogTimestamp Table](#logtimestamp-table)
       * [Create Column Indices](#create-column-indices)
   * [Log Server Build Instructions](#log-server-build-instructions)
+    * [Log Server Configuration](#log-server-configuration)
+    * [Run Docker Container](#run-docker-container)
 
 # Server Architecture
 
@@ -243,10 +245,10 @@ To run the Docker container, and thus the Xconf Log Server, use:
 $ docker run --network xconf-logserver-network -p 8080:8080 -v /opt/logserver/logs:/opt/logserver/logs -t -i logserver:v0.1.0
 ````
 
-The _xconf-logserver-network_ is the Docker bridge network configured to work with the Cassandra DB Docker container (see above) that manages the log server's meta-data. If the log server is configured to use a different Cassandra server, then the --network option may be dropped.
+The **xconf-logserver-network** is the Docker bridge network configured to work with the Cassandra DB Docker container (see above). If the log server is configured to use a different Cassandra server, then the **--network** option may be dropped.
 
-The logserver Docker port 8080 is mapped to the Docker host platform running the log server. If the log server is configured to use a different port (see config.yml), then this port should be modified appropriately to map the correct value.
+The log server Docker port **8080** is mapped to the Docker host platform running the log server. If the log server is configured to use a different port (see _config.yml_), then this port should be modified appropriately to map the correct value.
 
-The logserver Docker directory, /opt/logserver/logs is mapped to the Docker host platform directory /opt/logserver/logs. If the config.yml file specifies a different directory, then this volume specification should be modified appropriately to map the correct location.
+The log server Docker directory, **/opt/logserver/logs** is mapped to the Docker host platform directory **/opt/logserver/logs**. If the _config.yml_ file specifies a different directory, then this volume specification should be modified appropriately to map the correct location.
 
  

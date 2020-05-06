@@ -1,5 +1,11 @@
 This page provides a portal for disseminating Developer information.
 
+## Table of Contents
+* [Server Architecture](#server-architecture)
+  * [Web User Interface](#web-user-interface)
+  * [REST API](#rest-api)
+* [Docker Support](#docker-support)
+
 # Server Architecture
 
 The following image shows how the Alticast Xconf Log Server is defined in context of the RDK Xconf Server technology.
@@ -31,7 +37,13 @@ So the _owner_ is essentially the MAC Address for the RDK STB and _create_date_ 
 
 The _time_id_ data is a unique identifier, based on a UTC timestamp for when the log file was uploaded to the log server. It is the primary key for searching on the meta-data.
 
-The log server REST API provides a service for querying the meta-data, returning information on the log files being served.
+## Web User Interface
+
+The Alticast Xconf Log Server provides a simple Web UI. The Web UI may be used to list and identify which logs currently reside on the server.
+
+## REST API
+
+The log server REST API provides a service for querying the meta-data, returning information on the log files being served. The REST API may also be used to upload log files, independent of the RDK Xconf Log Server. The log files may also be downloaded from the server using the REST API.
 
 # Docker Support
 

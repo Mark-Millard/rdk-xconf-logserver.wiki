@@ -6,3 +6,4 @@ The Alticast Xconf Log Server is a simple file server written in the Go Language
 
 * [User Portal](https://github.com/alticast/rdk-xconf-logserver/wiki/User-Portal)
 * [Developer Portal](https://github.com/alticast/rdk-xconf-logserver/wiki/Developer-Portal)
+* [Xconf Server Overview](https://github.com/alticast/rdk-xconf-logserver/wiki/Xconf-Server-Overview)

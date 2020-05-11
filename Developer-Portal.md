@@ -45,7 +45,7 @@ The Alticast Xconf Log Server provides a simple Web UI. The Web UI may be used t
 
 The log server REST API provides a service for querying the meta-data, returning information on the log files being served. The REST API may also be used to upload, download and delete log files, independent of the RDK Xconf Log Server. Finally, meta-data may be obtained by querying the log server using the REST API.
 
-The API may be found on the public Postman server at [documenter.postman.com](https://documenter.getpostman.com/view/5341212/SzmcbzBm)
+The API may be found on the public Postman server at [documenter.postman.com](https://documenter.getpostman.com/view/5341212/SzmcbzBm).
 
 # Docker Support
 

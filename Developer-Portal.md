@@ -50,3 +50,7 @@ The API may be found on the public Postman server at [documenter.postman.com](ht
 # Docker Support
 
 Instructions for building the Docker image of the Xconf Log Server may be found on the [Docker Build Instructions wiki page](https://github.com/alticast/rdk-xconf-logserver/wiki/Docker-Build-Instructions).
+
+# Xconf Server Configuration
+
+To use the Alticast Xconf Log Server, a user must configure the RDK Xconf Server to reference the log server as an upload repository. Instructions for doing this may be found on the [Create Upload Repository](https://github.com/alticast/rdk-xconf-logserver/wiki/Create-Upload-Repository-(Xconf-Server-Configuration) wiki page.

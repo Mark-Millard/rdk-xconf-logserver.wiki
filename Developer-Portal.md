@@ -5,6 +5,7 @@ This page provides a portal for disseminating Developer information.
   * [Web User Interface](#web-user-interface)
   * [REST API](#rest-api)
 * [Docker Support](#docker-support)
+* [Xconf Server Configuration](#xconf-server-configuration)
 
 # Server Architecture
 
@@ -53,4 +54,4 @@ Instructions for building the Docker image of the Xconf Log Server may be found 
 
 # Xconf Server Configuration
 
-To use the Alticast Xconf Log Server, a user must configure the RDK Xconf Server to reference the log server as an upload repository. Instructions for doing this may be found on the [Create Upload Repository](https://github.com/alticast/rdk-xconf-logserver/wiki/Create-Upload-Repository-(Xconf-Server-Configuration) wiki page.
+To use the Alticast Xconf Log Server, a user must configure the RDK Xconf Server to reference the log server as an upload repository. Instructions for doing this may be found on the [Create Upload Repository](https://github.com/alticast/rdk-xconf-logserver/wiki/Create-Upload-Repository-(Xconf-Server-Configuration)) wiki page.

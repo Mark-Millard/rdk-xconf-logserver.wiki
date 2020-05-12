@@ -21,3 +21,5 @@ where __log_server_ip_address__ is the IP Address for the Alticast Xconf Log Ser
 ![Xconf Server Create Upload Reposityr](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_DCM_Create_Upload_Repository.png)
 
 # Detailed Instructions
+
+Coming soon.

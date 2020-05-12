@@ -10,7 +10,7 @@ The instructions on this page assume that the user is already familiar with brin
 
 # Quick Instructions
 
-In the Xconf Server Angular Admin UI, create a upload repository that references the Alticast Xconf Log Server. Give the log server reference a __Name__, __Description__ and, most importantly, identify the __URL__. Specify the HTTP protocol and locator for the Log Server upload REST API. For example, the URL should look something like
+In the Xconf Server _Angular Admin UI_, create a upload repository that references the Alticast Xconf Log Server. Give the log server reference a __Name__, __Description__ and, most importantly, identify the __URL__. Specify the HTTP protocol and locator for the Log Server upload REST API. For example, the URL should look something like
 
 ````
 http://<log_server_ip_address>:8080/api/v1/logs/upload

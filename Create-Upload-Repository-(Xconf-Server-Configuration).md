@@ -3,6 +3,7 @@ This page describes how to use the [Xconf-OSS Angular Admin](https://wiki.rdkcen
 ## Table of Contents
 * [Assumptions](#assumptions)
 * [Quick Instructions](#quick-instructions)
+* [Detailed Instructions](#detailed-instructions)
 
 # Assumptions
 

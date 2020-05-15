@@ -5,7 +5,7 @@ This page describes how to use the [Xconf-OSS Angular Admin](https://wiki.rdkcen
 * [Detailed Instructions](#detailed-instructions)
 * [Create Common Xconf Server Configuration](#create-common-xconf-server-configuration)
   * [Environments](#environments)
-  * [Models listing](#models-listing)
+  * [Model listing](#model-listing)
   * [MAC Address listing](#mac-address-listing)
 
 # Assumptions

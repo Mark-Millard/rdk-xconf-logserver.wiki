@@ -37,4 +37,18 @@ After saving, the result should look like:
 
 ### Model listing
 
+The Models listing interface is used to specify RDK set-top device manufacturing model information. For this demonstration, use the RDK Raspberry Pi reference device.
+
+In the Xconf _Angular Admin UI_ application, select the "_**Common->Models**_" pull-down menu from the tool bar.
+
+![Empty Models Listing](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Empty_Models.png)
+
+Use the "_**+Create**_" button to bring up the UI to create a new Model. Fill out the **Id** and **Description** fields and press the "_**Save**_" button to create the _RPI_ mdoel definition. See the following image for an example on how to fill out the page:
+
+![Raspberry Pi Model Defintion](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Model_Raspberry_Pi.png)
+
+After saving, the Models listing should look like:
+
+![RPI Models Listing](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Model_Raspberry_Pi_Result.png)
+
 ### MAC Address listing

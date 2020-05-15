@@ -43,7 +43,7 @@ In the Xconf _Angular Admin UI_ application, select the "_**Common->Models**_" p
 
 ![Empty Models Listing](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Empty_Models.png)
 
-Use the "_**+Create**_" button to bring up the UI to create a new Model. Fill out the **Id** and **Description** fields and press the "_**Save**_" button to create the _RPI_ mdoel definition. See the following image for an example on how to fill out the page:
+Use the "_**+Create**_" button to bring up the UI to create a new Model. Fill out the **Id** and **Description** fields and press the "_**Save**_" button to create the _RPI_ model definition. See the following image for an example on how to fill out the page:
 
 ![Raspberry Pi Model Defintion](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Model_Raspberry_Pi.png)
 

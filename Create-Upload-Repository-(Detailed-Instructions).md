@@ -23,6 +23,18 @@ To effectively use the Xconf Server services, some common elements must first be
 
 ### Environments
 
+In the RDK Xconf _Angular Admin UI_ application, create a development environment configuration by selecting the "_**Common->Environments**_" pull-down menu from the tool bar.
+
+![Empty Environments Page](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Empty_Environments.png)
+
+Use the "_**+Create**_" button to bring up the UI to create a new Environment. Fill out the **Id** and **Description** fields and press the "_**Save**_" button to create the _Dev_ environment. See the following image for an example on how to fill out the page:
+
+![Edit Environments Page](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Dev_Environment.png)
+
+After saving, the result should look like:
+
+![Dev Environment Result](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Dev_Environment_Result.png)
+
 ### Model listing
 
 ### MAC Address listing

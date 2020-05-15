@@ -25,4 +25,4 @@ The Alticast Log Server setting may now be used in the Log Upload Settings when 
 
 # Detailed Instructions
 
-Coming soon.
+Detailed instructions for integrating the Alticast Xconf Log Server with the RDk Xconf Server may be found on the [Create Upload Respository](https://github.com/alticast/rdk-xconf-logserver/wiki/Create-Upload-Repository-(Detailed-Instructions)) wiki page.

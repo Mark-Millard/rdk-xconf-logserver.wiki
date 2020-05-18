@@ -56,4 +56,4 @@ If you don't wish to use Docker, then instructions for building and running the 
 
 # Xconf Server Configuration
 
-To use the Alticast Xconf Log Server, a user must configure the RDK Xconf Server to reference the log server as an upload repository. Instructions for doing this may be found on the [Create Upload Repository](https://github.com/alticast/rdk-xconf-logserver/wiki/Create-Upload-Repository-(Xconf-Server-Configuration)) wiki page.
+To use the Alticast Xconf Log Server, a user must configure the RDK Xconf Server to reference the log server as an upload repository. Instructions for doing this may be found on the [Create Upload Repository](https://github.com/alticast/rdk-xconf-logserver/wiki/Create-Upload-Repository-(Detailed-Instructions)) wiki page.

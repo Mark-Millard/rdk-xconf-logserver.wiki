@@ -71,4 +71,4 @@ Use the "_**+Create**_" button to bring up the UI to create a new MAC Address li
 
 After saving, the MAC Address listing should look like:
 
-https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Add_MAC_List_Result.png
+![MAC Address Result](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Add_MAC_List_Result.png)

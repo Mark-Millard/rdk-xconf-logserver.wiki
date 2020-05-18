@@ -7,6 +7,7 @@ This page describes how to use the [Xconf-OSS Angular Admin](https://wiki.rdkcen
   * [Environments](#environments)
   * [Model listing](#model-listing)
   * [MAC Address listing](#mac-address-listing)
+* [Create Upload Repository](#create-upload-repository)
 
 # Assumptions
 
@@ -72,3 +73,29 @@ Use the "_**+Create**_" button to bring up the UI to create a new MAC Address li
 After saving, the MAC Address listing should look like:
 
 ![MAC Address Result](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Add_MAC_List_Result.png)
+
+# Create Upload Repository
+
+In the Xconf Server _Angular Admin UI_, create a upload repository that references the Alticast Xconf Log Server.
+
+Select "_**DCM->Upload repository**_" from the menu bar, bringing up the "_**Upload repositories**_" page. Now select the "_**+Create**_" button in the upper, right-hand corner.
+
+
+
+#### Create an Upload Repository Reference
+
+On the "_**Create Upload repository**_" page, give the log server reference a __Name__, __Description__ and, most importantly, identify the __URL__. Specify the HTTP protocol and locator for the Log Server upload REST API. For example, the URL should look something like
+
+````
+http://<log_server_ip_address>:8080/api/v1/logs/upload
+````
+
+where __log_server_ip_address__ is the IP Address for the Alticast Xconf Log Server. Refer to the following image for an example.
+
+![Xconf Server Create Upload Reposityr](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_DCM_Create_Upload_Repository.png)
+
+After saving, the upload repository should look like:
+
+![Upload Repository Result](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_DCM_Upload_Repositories.png)
+
+The Alticast Log Server setting may now be used in the Log Upload Settings when creating a DCM Formula.

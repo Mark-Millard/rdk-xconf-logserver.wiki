@@ -27,6 +27,8 @@ In the RDK Xconf _Angular Admin UI_ application, create a development environmen
 
 ![Empty Environments Page](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Empty_Environments.png)
 
+#### Create an Environment
+
 Use the "_**+Create**_" button to bring up the UI to create a new Environment. Fill out the **Id** and **Description** fields and press the "_**Save**_" button to create the _Dev_ environment. See the following image for an example on how to fill out the page:
 
 ![Edit Environments Page](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Dev_Environment.png)
@@ -42,6 +44,8 @@ The Models listing interface is used to specify RDK set-top device manufacturing
 In the Xconf _Angular Admin UI_ application, select the "_**Common->Models**_" pull-down menu from the tool bar.
 
 ![Empty Models Listing](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Empty_Models.png)
+
+#### Create a STB Model
 
 Use the "_**+Create**_" button to bring up the UI to create a new Model. Fill out the **Id** and **Description** fields and press the "_**Save**_" button to create the _RPI_ model definition. See the following image for an example on how to fill out the page:
 
@@ -59,6 +63,12 @@ In the Xconf _Angular Admin UI_ application, select the "_**Common->MAC**_" pull
 
 ![Empty Mac Lists](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Empty_MAC_Lists.png)
 
+#### Create a STB Mac Address
+
 Use the "_**+Create**_" button to bring up the UI to create a new MAC Address list. Fill out the **Name** and **Data** fields and press the "_**Save**_" button to create the _RPI_ MAC Address. The _Data_ field is where you specify the MAC Address. See the following image for an example on how to fill out the page:
 
 ![MAC Address UI](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Add_MAC_List.png)
+
+After saving, the MAC Address listing should look like:
+
+https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Add_MAC_List_Result.png

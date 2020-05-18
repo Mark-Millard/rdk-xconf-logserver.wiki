@@ -52,3 +52,13 @@ After saving, the Models listing should look like:
 ![RPI Models Listing](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Model_Raspberry_Pi_Result.png)
 
 ### MAC Address listing
+
+The MAC Address listing interface is used to specify the RDK set-top device MAC Address that Xconf services will be integrating with. Specify the MAC Address for the Raspberry Pi reference device.
+
+In the Xconf _Angular Admin UI_ application, select the "_**Common->MAC**_" pull-down menu from the tool bar.
+
+![Empty Mac Lists](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Empty_MAC_Lists.png)
+
+Use the "_**+Create**_" button to bring up the UI to create a new MAC Address list. Fill out the **Name** and **Data** fields and press the "_**Save**_" button to create the _RPI_ MAC Address. The _Data_ field is where you specify the MAC Address. See the following image for an example on how to fill out the page:
+
+![MAC Address UI](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_Common_Add_MAC_List.png)

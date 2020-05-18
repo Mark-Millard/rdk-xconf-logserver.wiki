@@ -80,7 +80,7 @@ In the Xconf Server _Angular Admin UI_, create a upload repository that referenc
 
 Select "_**DCM->Upload repository**_" from the menu bar, bringing up the "_**Upload repositories**_" page. Now select the "_**+Create**_" button in the upper, right-hand corner.
 
-
+![Empty Upload Repositories](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Xconf_Server_DCM_Empty_Upload_Repositories.png)
 
 #### Create an Upload Repository Reference
 

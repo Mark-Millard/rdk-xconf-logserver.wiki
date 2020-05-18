@@ -6,7 +6,7 @@ This page provides a portal for disseminating End User information.
 
 # Xconf Server Configuration
 
-Instructions for configuring and using the Alticast Xconf Log Server with the RDK Xconf Server may be found on the  [Create Upload Repository](https://github.com/alticast/rdk-xconf-logserver/wiki/Create-Upload-Repository-(Xconf-Server-Configuration)) wiki page.
+Instructions for configuring and using the Alticast Xconf Log Server with the RDK Xconf Server may be found on the  [Create Upload Repository](https://github.com/alticast/rdk-xconf-logserver/wiki/Create-Upload-Repository-(Quick-Instructions)) wiki page.
 
 # Log Server Web UI
 

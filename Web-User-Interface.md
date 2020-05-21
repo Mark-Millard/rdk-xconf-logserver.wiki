@@ -13,7 +13,7 @@ http://<host_ip_address>:<port>/index
 
 where **host_ip_address** is the IP Address for the Xconf Log Server and **port** is the port that the server will be listening on.
 
-For example: "_http://192.168.1.26:8080/index_"
+For example: <nolink>"_http://192.168.1.26:8080/index_"</nolink>
 
 The web page should look something like:
 

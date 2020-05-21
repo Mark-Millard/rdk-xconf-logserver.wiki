@@ -10,4 +10,4 @@ Instructions for configuring and using the Alticast Xconf Log Server with the RD
 
 # Log Server Web UI
 
-Instructions for using the Alticast Log Server Web User Interface are documented at XXX.
+Instructions for using the Alticast Log Server Web User Interface are documented on the [Web User Interface](https://github.com/alticast/rdk-xconf-logserver/wiki/Web-User-Interface) wiki page.

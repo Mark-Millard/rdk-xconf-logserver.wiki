@@ -4,6 +4,8 @@ This page provides information on how to navigate the Xconf Log Server WebUI.
 * [Launch the Xconf Log Server WebUI](#launch-the-xconf-log-server-webui)
 * [Description](#description)
   * [Search by File Name](#search-by-file-name)
+  * [Search by File Size](#search-by-file-size)
+  * [Search by File Creation Date](#search-by-file-creation-date)
 
 # Launch the Xconf Log Server WebUI
 
@@ -51,4 +53,18 @@ Lower Bound: 20720
 Upper Bound: 89900
 
 will search for all log files that have a size between 20720 and 89900 bytes.
+````
+
+If only the lower bound field is specified, leaving the upper bound field empty, then all logs matching the lower bound value **and** greater will be returned.
+
+If only the upper bound field is specified, leaving the lower bound field empty, then all logs matching the upper bound value **and lesser** will be returned.
+
+## Search by File Creation Date
+
+The filter for searching for logs by creation date works similar to the size query, using a range of dates to determine the query. The two "**Create Date**" fields are used to specify a range for the creation date query. The left field is the lower bound for the range and the right field is the upper bound; the value in the field is inclusive. A mathematical expression for the range may be thought of as "_lower_bound >= search_result <= upper_bound_".
+
+When selecting one of the range fields, a calendar will pop-up, allowing the the user to select a date. After the date range is identified, use the "**Search**" button to perform the query.
+
+````
+Note: currently there is no option to select a time range in addition to the date.
 ````

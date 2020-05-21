@@ -2,6 +2,7 @@ This page provides information on how to navigate the Xconf Log Server WebUI.
 
 ## Table of Contents
 * [Launch the Xconf Log Server WebUI](#launch-the-xconf-log-server-webui)
+* [Description](#description)
 
 # Launch the Xconf Log Server WebUI
 
@@ -13,8 +14,14 @@ http://<host_ip_address>:<port>/index
 
 where **host_ip_address** is the IP Address for the Xconf Log Server and **port** is the port that the server will be listening on.
 
-For example: <nolink>"_http://192.168.1.26:8080/index_"</nolink>
+For example: "_http://192.168.1.26:8080/index_"
 
 The web page should look something like:
 
 ![WebUI Landing Page](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Alticast-LogServer-WebUI.png)
+
+# Description
+
+Referring to the image above, you can see that the WebUI provides a listing of the log files being served by the  host. The user interface provides a way to navigate multiple pages if there are a large number of files to display. The number listings per page may be controlled by a pull-down menu selection in the upper right-hand corner of the screen.
+
+Each entry (row) in the listing displays the name of the log file, the creation date for the file and the size of the file (in bytes). There is also an icon for downloading and deleting the log file from the server.

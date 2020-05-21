@@ -11,9 +11,10 @@ To launch the Web user interface, simply type the following log server URL into 
 http://<host_ip_address>:<port>/index
 ````
 
-where **<host_ip_address>** is the IP Address for the Xconf Log Server and **<port>** is the port that the server will be listening on.
+where **host_ip_address** is the IP Address for the Xconf Log Server and **port** is the port that the server will be listening on.
 
 For example: "_http://192.168.1.26:8080/index_"
 
 The web page should look something like:
 
+![WebUI Landing Page](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Alticast-LogServer-WebUI.png)

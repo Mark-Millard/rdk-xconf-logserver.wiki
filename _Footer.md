@@ -1,1 +1,1 @@
-Copyright (C) 2020 Alticast Inc. All rights reserved.
+Copyright (C) 2020-2022 Alticast Inc. All rights reserved.

@@ -16,9 +16,10 @@ This page describes how to build and configure the Xconf Log Server using Docker
         * [LogSize Table](#logsize-table)
         * [LogTimestamp Table](#logtimestamp-table)
       * [Create Column Indices](#create-column-indices)
-  * [Log Server Build Instructions](#log-server-build-instructions)
-    * [Log Server Configuration](#log-server-configuration)
-    * [Run Docker Container](#run-docker-container)
+  * [Xconf Log Server](#xconf-log-server)
+    * [Log Server Build Instructions](#log-server-build-instructions)
+      * [Log Server Configuration](#log-server-configuration)
+      * [Run Docker Container](#run-docker-container)
 
 # Server Architecture
 
@@ -206,11 +207,11 @@ cqlsh:LogDataService> CREATE INDEX ON "LogSize" (size);
 
 > **Note**: the columns, “_contact_”, “_description_” and “_location_” in the LogEntry table will not be searchable since we are not indicating that they are secondary keys.
 
-Xconf Log Server Configuration
+# Xconf Log Server
+
 The Xconf Log Server may be built and executed as a Docker image.
 
-
-### Log Server Build Instructions
+## Log Server Build Instructions
 
 Begin by downloading the Xconf Log Server source from Github.
 
@@ -233,11 +234,11 @@ $ docker image ls -a
 
 You should see a **REPOSITORY** image listing for "_logserver_" with the build **TAG** "_v0.1.0_".
 
-#### Log Server Configuration
+### Log Server Configuration
 
 This build uses the default configuration, _config.yml_, located in “_/etc/logserver_”. The Cassandra host is specified for the _xconf-logserver-cassandra_ Docker container described above. Logs will be stored locally under the directory "_/opt/logserver/logs_".
 
-#### Run Docker Container
+### Run Docker Container
 
 To run the Docker container, and thus the Xconf Log Server, use:
 

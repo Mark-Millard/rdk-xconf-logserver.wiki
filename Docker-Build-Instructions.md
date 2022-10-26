@@ -96,7 +96,7 @@ You should see something like:
 
 ````
 Connected to Test Cluster at xconf-logserver:9042.
-[cqlsh 5.0.1 | Cassandra 2.1.21 | CQL spec 3.2.1 | Native protocol v3]
+[cqlsh 5.0.1 | Cassandra 3.11.9 | CQL spec 3.4.4 | Native protocol v4]
 Use HELP for help.
 cqlsh>
 ````

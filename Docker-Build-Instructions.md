@@ -216,7 +216,7 @@ The Xconf Log Server may be built and executed as a Docker image.
 Begin by downloading the Xconf Log Server source from Github.
 
 ````
-$ git clone https://github.com/alticast/rdk-xconf-logserver.git
+$ git clone https://github.com/Mark-Millard/rdk-xconf-logserver.git
 ````
 
 A “_Dockerfile_” has been provided that may be use for the construction of the image. To build the image, do the following:

@@ -45,15 +45,15 @@ Use "_docker network ls_" to verify that the network was created.
 
 ## Cassandra Configuration
 
-The Cassandra DB runs in a Docker container, utilizing an official image downloaded from the [Docker Hub](https://hub.docker.com/_/cassandra). For this configuration, Cassandra v2.1 is used.
+The Cassandra DB runs in a Docker container, utilizing an official image downloaded from the [Docker Hub](https://hub.docker.com/_/cassandra). For this configuration, Cassandra v3.111.9 is used.
 
 Downloading and running the Cassandra instance is simple:
 
 ````
-$ docker run --name xconf-logserver-cassandra --network xconf-logserver-network -d cassandra:2.1
+$ docker run --name xconf-logserver-cassandra --network xconf-logserver-network -d cassandra:3.11.9
 ````
 
-This should pull version 2.1 of the Docker Cassandra image and start the container.  The container will be named _xconf-logsserver-cassandra_.
+This should pull version 3.11.9 of the Docker Cassandra image and start the container.  The container will be named _xconf-logsserver-cassandra_.
 
 Use "_docker image ls_" and "_docker container ls_" to confirm that the Docker Cassandra image was built and that the container is running.
 

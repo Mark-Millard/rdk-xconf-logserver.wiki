@@ -89,7 +89,7 @@ You should now be ready to  configure the Cassandra database for the Xconf log s
 The following command starts another Cassandra container instance and runs cqlsh (Cassandra Query Language Shell) against your original Cassandra container, allowing you to execute CQL statements against your database instance:
 
 ````
-$ docker run -it --network xconf-logserver-network --rm cassandra cqlsh xconf-logserver-cassandra
+$ docker run -it --network xconf-logserver-network --rm cassandra:3.11.9 cqlsh xconf-logserver-cassandra
 ````
 
 You should see something like:

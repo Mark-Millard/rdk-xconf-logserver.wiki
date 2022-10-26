@@ -9,13 +9,13 @@ This page provides a portal for disseminating Developer information.
 
 # Server Architecture
 
-The following image shows how the Alticast Xconf Log Server is defined in context of the RDK Xconf Server technology.
+The following image shows how the Xconf Log Server is defined in context of the RDK Xconf Server technology.
 
-![Alticast Log Server Architecture](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Alticast-LogServer-Architecture.png)
+![Xconf Log Server Architecture](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Alticast-LogServer-Architecture.png)
 
-The Alticast Log Server is a RDK component that works in conjunction with the RDK Xconf Server, providing services for uploading and downloading logs collected from a RDK Xconf Client. The log server may be configured independently from the the RDK Xconf Server, using a separate Cassandra DB to manage meta-data associated with the log files.
+The Xconf Log Server is a RDK component that works in conjunction with the RDK Xconf Server, providing services for uploading and downloading logs collected from a RDK Xconf Client. The log server may be configured independently from the the RDK Xconf Server, using a separate Cassandra DB to manage meta-data associated with the log files.
 
-The STB Xconf Client uploads logs directly to the Alticast Xconf Log Server using a log server REST API. The URL for the log server REST API is obtained from the RDK Xconf Server Data Service. When the log file is transferred, the log server will generate meta-data for the log and store that meta-data in the Cassandra NoSQL database. The log server will also store the log file in the host server's local file system. The default location for the file storage is "_/opt/logserver/logs_".
+The STB Xconf Client uploads logs directly to the Xconf Log Server using a log server REST API. The URL for the log server REST API is obtained from the RDK Xconf Server Data Service. When the log file is transferred, the log server will generate meta-data for the log and store that meta-data in the Cassandra NoSQL database. The log server will also store the log file in the host server's local file system. The default location for the file storage is "_/opt/logserver/logs_".
 
 The meta-data generated for the log is:
 
@@ -40,7 +40,7 @@ The _time_id_ data is a unique identifier, based on a UTC timestamp for when the
 
 ## Web User Interface
 
-The Alticast Xconf Log Server provides a simple Web UI. The Web UI may be used to list and identify which logs currently reside on the server.
+The Xconf Log Server provides a simple Web UI. The Web UI may be used to list and identify which logs currently reside on the server.
 
 ## REST API
 
@@ -52,8 +52,8 @@ The API may be found on the public Postman server at [documenter.postman.com](ht
 
 Instructions for building the Docker image of the Xconf Log Server may be found on the [Docker Build Instructions wiki page](https://github.com/alticast/rdk-xconf-logserver/wiki/Docker-Build-Instructions).
 
-If you don't wish to use Docker, then instructions for building and running the Alticast Xconf Log Server may be found in the Readme.md file distributed with the source.
+If you don't wish to use Docker, then instructions for building and running the Xconf Log Server may be found in the Readme.md file distributed with the source.
 
 # Xconf Server Configuration
 
-To use the Alticast Xconf Log Server, a user must configure the RDK Xconf Server to reference the log server as an upload repository. Instructions for doing this may be found on the [Create Upload Repository](https://github.com/alticast/rdk-xconf-logserver/wiki/Create-Upload-Repository-(Detailed-Instructions)) wiki page.
+To use the Xconf Log Server, a user must configure the RDK Xconf Server to reference the log server as an upload repository. Instructions for doing this may be found on the [Create Upload Repository](https://github.com/alticast/rdk-xconf-logserver/wiki/Create-Upload-Repository-(Detailed-Instructions)) wiki page.

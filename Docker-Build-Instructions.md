@@ -73,7 +73,7 @@ Where **\<user\>** is the file owner for the directory "_/opt/logserver_" and **
 Then start the Cassandra container like this:
 
 ````
-$ docker run --name xconf-logserver-cassandra -v /opt/logserver/cassandra:/var/lib/cassandra --network xconf-logserver-network -d cassandra:2.1
+$ docker run --name xconf-logserver-cassandra -v /opt/logserver/cassandra:/var/lib/cassandra --network xconf-logserver-network -d cassandra:3.11.9
 ````
 
 The "_-v /opt/logserver/cassandra:/var/lib/cassandra_" part of the command mounts the "_/opt/logserver/cassandra_" directory from the underlying host system as "_/var/lib/cassandra_" inside the container, where Cassandra by default will write its data files.

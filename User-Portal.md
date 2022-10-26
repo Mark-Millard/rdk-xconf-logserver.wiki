@@ -10,4 +10,4 @@ Instructions for configuring and using the Xconf Log Server with the RDK Xconf S
 
 # Log Server Web UI
 
-Instructions for using the Xconf Log Server Web User Interface are documented on the [Web User Interface](https://github.com/alticast/rdk-xconf-logserver/wiki/Web-User-Interface) wiki page.
+Instructions for using the Xconf Log Server Web User Interface are documented on the [Web User Interface](https://github.com/Mark-Millard/rdk-xconf-logserver/wiki/Web-User-Interface) wiki page.

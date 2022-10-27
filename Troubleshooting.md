@@ -1,0 +1,12 @@
+This page provides hints to troubleshoot the Xconf Log Server configuration.
+
+## Unable to connect to Cassandra Docker container
+
+If you are having trouble connecting to the Cassandra DB docker container when starting up the Xconf Log server, then it may be because the “hosts” IP address is incorrect.
+
+Use the following command to see what the IP Address is for the docker container:
+
+`````
+$ docker network inspect gota-aotaserver-network -f "{{json .Containers}}"
+`````
+

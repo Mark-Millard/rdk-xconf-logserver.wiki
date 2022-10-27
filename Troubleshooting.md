@@ -7,7 +7,7 @@ If you are having trouble connecting to the Cassandra DB docker container when s
 Use the following command to see what the IP Address is for the docker container:
 
 `````
-$ docker network inspect gota-aotaserver-network -f "{{json .Containers}}"
+$ docker network inspect xconf-logserver-network -f "{{json .Containers}}"
 `````
 
 You should see something like:

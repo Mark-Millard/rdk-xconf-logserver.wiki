@@ -74,7 +74,7 @@ Xconf Log Server's REST API. For example:
 `````
 // Set BASE_URI to the URL for the XConf Log Server RESTful API.
 BASE_URI: "http://52.7.35.185:8080/api/v1/logs"
-````
+`````
 will reference the server at IP address **52.7.35.185**.
 
 The _Config.js_ file can be found in the **src/templates/js** directory.

@@ -55,11 +55,17 @@ The log server REST API provides a service for querying the meta-data, returning
 
 The API may be found on the public Postman server at [documenter.postman.com](https://documenter.getpostman.com/view/5341212/SzmcbzBm).
 
-# Docker Compose Support (Recommended)
+# Docker Support
+
+There are two ways to build the Xconf Log Server using Docker. The recommended way is to use the Docker Compose method. You may also
+build each of the server components using separate container instructions; this approach will take more work to stand up the server
+configuration.
+
+## Docker Compose Support (Recommended)
 
 Instructions for building all of the Docker images used by the Xconf Log Server may be found on the Xconf Log Server Docker Compose Configuration wiki page.
 
-# Docker Support
+## Docker Build Instructions
 
 Instructions for building the Docker image of the Xconf Log Server may be found on the [Docker Build Instructions wiki page](https://github.com/alticast/rdk-xconf-logserver/wiki/Docker-Build-Instructions).
 

@@ -38,9 +38,7 @@ On the left-hand side of interface, you can search for logs based on filter crit
 
 To obtain a list of the logs by file name, simply type in the name of the file in the "**File Name**" field. If a log file exists by that name, then it will appear in the list when the "**Search**" button is pressed. If no matching entries are found, then an empty list will be displayed.
 
-````
-:information_source: **Note**: wildcards are not yet supported by the REST API used to query the log server. This is currently a limitation of the version of Cassandra CQL being used.
-````
+| :information_source: **Note**: wildcards are not yet supported by the REST API used to query the log server. This is currently a limitation of the version of Cassandra CQL being used.
 
 ## Search by File Size
 

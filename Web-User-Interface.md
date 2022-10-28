@@ -6,6 +6,7 @@ This page provides information on how to navigate the Xconf Log Server WebUI.
   * [Search by File Name](#search-by-file-name)
   * [Search by File Size](#search-by-file-size)
   * [Search by File Creation Date](#search-by-file-creation-date)
+* [UI Configuration](#ui-configuration)
 
 # Launch the Xconf Log Server WebUI
 
@@ -67,7 +68,7 @@ When selecting one of the range fields, a calendar will pop-up, allowing the the
 
 # UI Configuration
 
-The Web UI can be configured by modifying the Javascript file _Config.js_. In fact, this must be done in order to point the BASE_URL to the
+The Web UI can be configured by modifying the Javascript file _Config.js_. In fact, this must be done in order to point the **BASE_URI** to the
 Xconf Log Server's REST API. For example:
 
 `````
@@ -76,4 +77,4 @@ BASE_URI: "http://52.7.35.185:8080/api/v1/logs"
 ````
 will reference the server at IP address **52.7.35.185**.
 
-The _Config.js_ file can be found in the _**src/templates/js**_ directory.
+The _Config.js_ file can be found in the **src/templates/js** directory.

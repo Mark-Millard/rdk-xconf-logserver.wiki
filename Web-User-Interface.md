@@ -38,7 +38,7 @@ On the left-hand side of interface, you can search for logs based on filter crit
 
 To obtain a list of the logs by file name, simply type in the name of the file in the "**File Name**" field. If a log file exists by that name, then it will appear in the list when the "**Search**" button is pressed. If no matching entries are found, then an empty list will be displayed.
 
-| :information_source: **Note**: wildcards are not yet supported by the REST API used to query the log server. This is currently a limitation of the version of Cassandra CQL being used.
+> :information_source: **Note**: wildcards are not yet supported by the REST API used to query the log server. This is currently a limitation of the version of Cassandra CQL being used.
 
 ## Search by File Size
 
@@ -63,6 +63,17 @@ The filter for searching for logs by creation date works similar to the size que
 
 When selecting one of the range fields, a calendar will pop-up, allowing the the user to select a date. After the date range is identified, use the "**Search**" button to perform the query.
 
+> :information_source: **Note**: currently there is no option to select a time range in addition to the date.
+
+# UI Configuration
+
+The Web UI can be configured by modifying the Javascript file _Config.js_. In fact, this must be done in order to point the BASE_URL to the
+Xconf Log Server's REST API. For example:
+
+`````
+// Set BASE_URI to the URL for the XConf Log Server RESTful API.
+BASE_URI: "http://52.7.35.185:8080/api/v1/logs"
 ````
-:information_source: **Note**: currently there is no option to select a time range in addition to the date.
-````
+will reference the server at IP address **52.7.35.185**.
+
+The _Config.js_ file can be found in the _**src/templates/js**_ directory.

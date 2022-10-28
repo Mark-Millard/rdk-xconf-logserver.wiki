@@ -9,6 +9,13 @@ This page provides a portal for disseminating Developer information.
 
 # Server Architecture
 
+The Xconf Log Server is comprised of the following components:
+
+* Cassandra DB(s) - Used for log meta-data and user/role REST API authorization.
+* Redis DB - Runtime database used to manage JWT token authorization for REST API.
+* Xconf Log Server - Log REST API for uploading and downloading log files. Also provides simple Web UI
+* File Server - Used to store uploaded logs.
+
 The following image shows how the Xconf Log Server is defined in context of the RDK Xconf Server technology.
 
 ![Xconf Log Server Architecture](https://github.com/alticast/rdk-xconf-logserver/blob/master/doc/images/Alticast-LogServer-Architecture.png)
@@ -47,6 +54,10 @@ The Xconf Log Server provides a simple Web UI. The Web UI may be used to list an
 The log server REST API provides a service for querying the meta-data, returning information on the log files being served. The REST API may also be used to upload, download and delete log files, independent of the RDK Xconf Log Server. Finally, meta-data may be obtained by querying the log server using the REST API.
 
 The API may be found on the public Postman server at [documenter.postman.com](https://documenter.getpostman.com/view/5341212/SzmcbzBm).
+
+# Docker Compose Support (Recommended)
+
+Instructions for building all of the Docker images used by the Xconf Log Server may be found on the Xconf Log Server Docker Compose Configuration wiki page.
 
 # Docker Support
 

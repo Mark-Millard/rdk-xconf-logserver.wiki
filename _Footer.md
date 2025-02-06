@@ -1,1 +1,1 @@
-Copyright (C) 2022 Auteur Art & Technology, LLC. All rights reserved.
+Copyright (C) 2022-2025 Auteur Art & Technology, LLC. All rights reserved.
